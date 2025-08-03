@@ -352,6 +352,18 @@ test_plan:
         agent: "main"
         comment: "NEW FEATURE: Added ReactMarkdown with remarkGfm for better AI response formatting. Enhanced readability with proper typography and dark mode support. Ready for testing."
 
+  - task: "ElevenLabs Voice Agent Integration"
+    implemented: true
+    working: true
+    file: "/app/frontend/public/index.html"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: true
+        agent: "main"
+        comment: "Successfully integrated ElevenLabs ConvAI widget (agent_4101k1p8rh7hfger6gxtadn88ccs) into the homepage. Added script to index.html and embedded widget element. Users can now interact with AI voice agent directly on the homepage. Also removed 'Made with Emergent' branding as requested."
+
 agent_communication:
   - agent: "main"
     message: "Major TraveAI upgrade complete! Enhanced modern UI with gradient design, Clerk authentication integration, improved AI prompts for better travel planning, comprehensive dashboard features, and professional travel app aesthetics. Ready for comprehensive testing of the enhanced system."
